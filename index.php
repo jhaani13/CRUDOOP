@@ -6,5 +6,6 @@ var_dump($User->getAll());
 var_dump($User->getById(id:1));
 $User->connect();
 
+echo "belajar";
 
 ?>
